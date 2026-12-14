@@ -25,9 +25,10 @@
 
 ```bash
 cd ~/.dsh/profiles/desktop
-# 将本仓库放到 node_modules/lingwu-plugin-dsh，或在 package.json 的
-# dependencies 加 "lingwu-plugin-dsh": "0.1.0"，并把 "lingwu-plugin-dsh"
-# 追加到 dsh.profile.bundles
+# 将本仓库复制到 plugins/lingwu-plugin-dsh，并把 node_modules/lingwu-plugin-dsh
+# 复制一份（或由 pnpm 安装）；在 package.json 的 dependencies 写
+# "lingwu-plugin-dsh": "file:./plugins/lingwu-plugin-dsh"，并把
+# "lingwu-plugin-dsh" 追加到 dsh.profile.bundles
 ```
 
 ## 卸载

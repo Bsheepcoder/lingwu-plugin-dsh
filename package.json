@@ -1,0 +1,26 @@
+{
+  "name": "lingwu-plugin-dsh",
+  "version": "0.1.0",
+  "description": "灵坞 × DeepSeek Harness 桥接插件：活跃会话过程、审批提示与会话控制",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "Apache-2.0"
+}

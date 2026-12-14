@@ -1,0 +1,4 @@
+# 灵坞桥接插件：由 profile 的 dsh.profile.bundles 选中本包后自动插入。
+- insert:
+    - id: lingwu-dsh-bridge
+      name: lingwu-plugin-dsh
